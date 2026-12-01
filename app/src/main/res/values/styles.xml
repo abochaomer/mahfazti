@@ -1,0 +1,150 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Mz_Launch" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">@color/launch_bg</item>
+        <item name="android:colorAccent">#0F9D74</item>
+        <item name="android:colorPrimary">#0F9D74</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+    </style>
+    <style name="Mz_Emerald_Light" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:colorPrimary">#0F9D74</item>
+        <item name="android:colorPrimaryDark">#0F9D74</item>
+        <item name="android:colorAccent">#0F9D74</item>
+        <item name="android:colorControlActivated">#0F9D74</item>
+        <item name="android:windowBackground">@color/bg_light</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowLightStatusBar">true</item>
+    </style>
+    <style name="Mz_Emerald_Dark" parent="android:Theme.Material.NoActionBar">
+        <item name="android:colorPrimary">#2BA884</item>
+        <item name="android:colorPrimaryDark">#2BA884</item>
+        <item name="android:colorAccent">#2BA884</item>
+        <item name="android:colorControlActivated">#2BA884</item>
+        <item name="android:windowBackground">@color/bg_dark</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+    <style name="Mz_Ocean_Light" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:colorPrimary">#2563EB</item>
+        <item name="android:colorPrimaryDark">#2563EB</item>
+        <item name="android:colorAccent">#2563EB</item>
+        <item name="android:colorControlActivated">#2563EB</item>
+        <item name="android:windowBackground">@color/bg_light</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowLightStatusBar">true</item>
+    </style>
+    <style name="Mz_Ocean_Dark" parent="android:Theme.Material.NoActionBar">
+        <item name="android:colorPrimary">#3F75ED</item>
+        <item name="android:colorPrimaryDark">#3F75ED</item>
+        <item name="android:colorAccent">#3F75ED</item>
+        <item name="android:colorControlActivated">#3F75ED</item>
+        <item name="android:windowBackground">@color/bg_dark</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+    <style name="Mz_Violet_Light" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:colorPrimary">#7C3AED</item>
+        <item name="android:colorPrimaryDark">#7C3AED</item>
+        <item name="android:colorAccent">#7C3AED</item>
+        <item name="android:colorControlActivated">#7C3AED</item>
+        <item name="android:windowBackground">@color/bg_light</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowLightStatusBar">true</item>
+    </style>
+    <style name="Mz_Violet_Dark" parent="android:Theme.Material.NoActionBar">
+        <item name="android:colorPrimary">#8B51EF</item>
+        <item name="android:colorPrimaryDark">#8B51EF</item>
+        <item name="android:colorAccent">#8B51EF</item>
+        <item name="android:colorControlActivated">#8B51EF</item>
+        <item name="android:windowBackground">@color/bg_dark</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+    <style name="Mz_Rose_Light" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:colorPrimary">#E11D48</item>
+        <item name="android:colorPrimaryDark">#E11D48</item>
+        <item name="android:colorAccent">#E11D48</item>
+        <item name="android:colorControlActivated">#E11D48</item>
+        <item name="android:windowBackground">@color/bg_light</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowLightStatusBar">true</item>
+    </style>
+    <style name="Mz_Rose_Dark" parent="android:Theme.Material.NoActionBar">
+        <item name="android:colorPrimary">#E4385D</item>
+        <item name="android:colorPrimaryDark">#E4385D</item>
+        <item name="android:colorAccent">#E4385D</item>
+        <item name="android:colorControlActivated">#E4385D</item>
+        <item name="android:windowBackground">@color/bg_dark</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+    <style name="Mz_Amber_Light" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:colorPrimary">#EA7A12</item>
+        <item name="android:colorPrimaryDark">#EA7A12</item>
+        <item name="android:colorAccent">#EA7A12</item>
+        <item name="android:colorControlActivated">#EA7A12</item>
+        <item name="android:windowBackground">@color/bg_light</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowLightStatusBar">true</item>
+    </style>
+    <style name="Mz_Amber_Dark" parent="android:Theme.Material.NoActionBar">
+        <item name="android:colorPrimary">#EC892E</item>
+        <item name="android:colorPrimaryDark">#EC892E</item>
+        <item name="android:colorAccent">#EC892E</item>
+        <item name="android:colorControlActivated">#EC892E</item>
+        <item name="android:windowBackground">@color/bg_dark</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+    <style name="Mz_Teal_Light" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:colorPrimary">#0891B2</item>
+        <item name="android:colorPrimaryDark">#0891B2</item>
+        <item name="android:colorAccent">#0891B2</item>
+        <item name="android:colorControlActivated">#0891B2</item>
+        <item name="android:windowBackground">@color/bg_light</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowLightStatusBar">true</item>
+    </style>
+    <style name="Mz_Teal_Dark" parent="android:Theme.Material.NoActionBar">
+        <item name="android:colorPrimary">#259EBB</item>
+        <item name="android:colorPrimaryDark">#259EBB</item>
+        <item name="android:colorAccent">#259EBB</item>
+        <item name="android:colorControlActivated">#259EBB</item>
+        <item name="android:windowBackground">@color/bg_dark</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+    <style name="Mz_Graphite_Light" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:colorPrimary">#475569</item>
+        <item name="android:colorPrimaryDark">#475569</item>
+        <item name="android:colorAccent">#475569</item>
+        <item name="android:colorControlActivated">#475569</item>
+        <item name="android:windowBackground">@color/bg_light</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowLightStatusBar">true</item>
+    </style>
+    <style name="Mz_Graphite_Dark" parent="android:Theme.Material.NoActionBar">
+        <item name="android:colorPrimary">#87909D</item>
+        <item name="android:colorPrimaryDark">#87909D</item>
+        <item name="android:colorAccent">#87909D</item>
+        <item name="android:colorControlActivated">#87909D</item>
+        <item name="android:windowBackground">@color/bg_dark</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+</resources>
