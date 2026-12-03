@@ -17,11 +17,11 @@ Mahfazti is a light, simple app that shows you where your money goes.
 
 ## Screenshots
 
-<img src="docs/screenshots/en-1.webp" width="220" alt="">
-<img src="docs/screenshots/en-2.webp" width="220" alt="">
-<img src="docs/screenshots/en-3.webp" width="220" alt="">
-<img src="docs/screenshots/en-4.webp" width="220" alt="">
-<img src="docs/screenshots/en-5.webp" width="220" alt="">
+<img src="docs/screenshots/en-1.webp" width="200" alt="">
+<img src="docs/screenshots/en-2.webp" width="200" alt="">
+<img src="docs/screenshots/en-3.webp" width="200" alt="">
+<img src="docs/screenshots/en-4.webp" width="200" alt="">
+<img src="docs/screenshots/en-5.webp" width="200" alt="">
 
 <div dir="rtl">
 
@@ -29,11 +29,11 @@ Mahfazti is a light, simple app that shows you where your money goes.
 
 </div>
 
-<img src="docs/screenshots/ar-1.webp" width="220" alt="">
-<img src="docs/screenshots/ar-2.webp" width="220" alt="">
-<img src="docs/screenshots/ar-3.webp" width="220" alt="">
-<img src="docs/screenshots/ar-4.webp" width="220" alt="">
-<img src="docs/screenshots/ar-5.webp" width="220" alt="">
+<img src="docs/screenshots/ar-1.webp" width="200" alt="">
+<img src="docs/screenshots/ar-2.webp" width="200" alt="">
+<img src="docs/screenshots/ar-3.webp" width="200" alt="">
+<img src="docs/screenshots/ar-4.webp" width="200" alt="">
+<img src="docs/screenshots/ar-5.webp" width="200" alt="">
 
 ---
 
